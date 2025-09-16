@@ -1,0 +1,241 @@
+{
+  "basics": {
+    "name": "Nilufar Iangiboeva",
+    "email": "nilufar.iangiboeva@gmail.com",
+    "phone": "",
+    "website": "https://github.com/niluia",
+    "summary": "Proactive Data Analytics professional with international experience, skilled in data engineering, visualization, and process optimization. Proficient in Power BI, Python, R, SQL, and Excel, with experience developing data-driven solutions that improve KPI accuracy, automate workflows, and support decision-making. Strong analytical and problem-solving skills, with practical experience in MILP modeling and optimization, including applications in airport slot allocation.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "countryCode": "IT",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "nilufar-iangiboeva",
+        "url": "https://linkedin.com/in/nilufar-iangiboeva"
+      },
+      {
+        "network": "ORCID",
+        "username": "0009-0008-3105-3259",
+        "url": "https://orcid.org/0009-0008-3105-3259"
+      },
+      {
+        "network": "GitHub",
+        "username": "niluia",
+        "url": "https://github.com/niluia"
+      }
+    ]
+  },
+  "work": [
+    {
+      "position": "Data Engineer Intern – Operational Excellence",
+      "company": "Diehl Metering SAS",
+      "startDate": "2025-08-01",
+      "endDate": "2025-09-30",
+      "summary": "Developed automated Power BI dashboards and engineered data transfer pipelines in Grafana, improving KPI tracking accuracy by 30% and enabling real-time monitoring for international trade processes. Built a semi-automated Excel system and 3 task management platforms (Airtable, Trello, Power Automate), reducing data entry errors and improving team coordination for 10+ weekly tasks. Collaborated with cross-functional teams, gaining in-depth knowledge of industrial and production processes and applying data-driven solutions to operational challenges."
+    },
+    {
+      "position": "Data Analyst Intern",
+      "company": "PJSC BANK ALEKSANDROVSKY",
+      "startDate": "2023-01-01",
+      "endDate": "2023-04-30",
+      "summary": "Improved IT infrastructure efficiency by optimizing data processes and supporting system troubleshooting, enhancing user experience across multiple platforms. Managed CRM data auditing, ensuring 99% data accuracy, and streamlined inventory management processes, reducing discrepancies by 15%. Collaborated with cross-functional teams to implement data-driven insights, improving decision-making and project outcomes."
+    },
+    {
+      "position": "Business Administration Intern",
+      "company": "JSC BIOCAD",
+      "startDate": "2022-06-01",
+      "endDate": "2022-09-30",
+      "summary": "Coordinated IT logistics for executive business trips, ensuring 100% adherence to timelines and budgets. Developed business plans for SEO strategies and branded merchandising for new product collections. Leveraged data analytics to optimize workflows, reducing administrative processing time by 20% and supporting strategic decision-making."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Ca’ Foscari University of Venice",
+      "area": "Data Analytics for Business and Society",
+      "studyType": "Master of Science",
+      "startDate": "2023-09-01",
+      "endDate": "2025-07-01"
+    },
+    {
+      "institution": "University of Montpellier",
+      "area": "Data Analytics for Business and Society (Erasmus+)",
+      "studyType": "Exchange Semester",
+      "startDate": "2024-09-01",
+      "endDate": "2025-01-31"
+    },
+    {
+      "institution": "National Research University Higher School of Economics",
+      "area": "International Business and Management; Minor in Data Mining and Machine Learning",
+      "studyType": "Bachelor",
+      "startDate": "2019-09-01",
+      "endDate": "2023-07-01"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Data Analytics",
+      "level": "Advanced"
+    },
+    {
+      "name": "Data Visualization",
+      "level": "Advanced"
+    },
+    {
+      "name": "AI Development",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Python",
+      "level": "Advanced"
+    },
+    {
+      "name": "RStudio",
+      "level": "Intermediate"
+    },
+    {
+      "name": "SQL",
+      "level": "Advanced"
+    },
+    {
+      "name": "Excel",
+      "level": "Advanced"
+    },
+    {
+      "name": "Power BI",
+      "level": "Advanced"
+    },
+    {
+      "name": "Statistical Analysis",
+      "level": "Advanced"
+    },
+    {
+      "name": "MILP Modeling and Optimization",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Project Management",
+      "level": "Intermediate"
+    },
+    {
+      "name": "IT Process Optimization",
+      "level": "Intermediate"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent (C1)"
+    },
+    {
+      "language": "Russian",
+      "fluency": "Native"
+    },
+    {
+      "language": "Uzbek",
+      "fluency": "Conversational"
+    },
+    {
+      "language": "French",
+      "fluency": "Elementary"
+    },
+    {
+      "language": "Italian",
+      "fluency": "Elementary"
+    },
+    {
+      "language": "Turkish",
+      "fluency": "Elementary"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Travel"
+    },
+    {
+      "name": "Hiking"
+    },
+    {
+      "name": "Data Science"
+    },
+    {
+      "name": "Operational Research"
+    }
+  ],
+  "references": [],
+  "publications": [
+    {
+      "name": "Narrowing the gender gap in youth entrepreneurship in Russia: The role of university education and environment",
+      "publisher": "Equality, Diversity and Inclusion: An International Journal, Emerald Group Publishing Limited",
+      "releaseDate": "2024-12-01",
+      "website": "https://doi.org/10.1108/EDI-03-2024-0102",
+      "summary": "Uskova, A., Iangiboeva, N., Shirokova, G., & Bodolica, V. (2024). Narrowing the gender gap in youth entrepreneurship in Russia: The role of university education and environment. Equality, Diversity and Inclusion: An International Journal. Emerald Group Publishing Limited. https://doi.org/10.1108/EDI-03-2024-0102"
+    }
+  ],
+  "presentations": [
+    {
+      "name": "Airspace World 2025 participant",
+      "event": "Lisbon",
+      "date": "2025-03-01",
+      "location": "Lisbon, Portugal",
+      "description": ""
+    },
+    {
+      "name": "Teaching Assistant - Consumer Behaviour",
+      "event": "National Research University Higher School of Economics",
+      "date": "2022-09-01",
+      "location": "Moscow, Russia",
+      "description": ""
+    },
+    {
+      "name": "SPIEF Event Coordinator",
+      "event": "St. Petersburg International Economic Forum",
+      "date": "2022-06-01",
+      "location": "St. Petersburg, Russia",
+      "description": ""
+    },
+    {
+      "name": "Sustainable Business Development Project supervisor in Gender Inclusion",
+      "event": "National Research University Higher School of Economics",
+      "date": "2022-05-01",
+      "location": "Moscow, Russia",
+      "description": ""
+    }
+  ],
+  "teaching": [
+    {
+      "course": "Consumer Behaviour",
+      "institution": "National Research University Higher School of Economics",
+      "date": "2022-09-01",
+      "role": "Teaching Assistant",
+      "description": ""
+    }
+  ],
+  "portfolio": [
+    {
+      "name": "WorldCarbonPricingDatabase",
+      "category": "Data Science Project",
+      "date": "2024-03-01",
+      "url": "https://github.com/niluia/WorldCarbonPricingDatabase",
+      "description": "A comprehensive database of carbon pricing policies worldwide."
+    },
+    {
+      "name": "PC_MASSA_project",
+      "category": "Mass Spectrometry Data Processing",
+      "date": "",
+      "url": "https://github.com/niluia/PC_MASSA_project",
+      "description": "Mass spectrometry data processing and visualization tools."
+    },
+    {
+      "name": "Health-Data-Science-Project",
+      "category": "Health Data Science",
+      "date": "",
+      "url": "https://github.com/LoreJob/Health-Data-Science-Project",
+      "description": "Collaborative health data analysis project."
+    }
+  ]
+}
